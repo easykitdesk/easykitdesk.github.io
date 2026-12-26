@@ -6,23 +6,34 @@
 <title>EasyKit 무료 진단·계산 도구</title>
 <meta name="description" content="1인사업자·프리랜서·학원 원장님을 위한 EasyKit 무료 실무 진단 도구 모음">
 <meta name="theme-color" content="#0F756E">
+<meta property="og:title" content="EasyKit 무료 진단·계산 도구">
+<meta property="og:description" content="부가세 누락 진단기 · 학원 사업장현황신고 누락 위험 진단기 — 로그인·서버 전송 없이 30초 무료 진단.">
+<meta property="og:url" content="https://easykitdesk.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
 <style>
   :root{--teal:#0F756E;--ink:#0F172A;--muted:#64748B;--bg:#F4F7F8;--line:#E2E8F0}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-  .wrap{max-width:560px;margin:0 auto;padding:40px 20px 60px}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;word-break:keep-all}
+  .wrap{max-width:600px;margin:0 auto;padding:40px 20px 60px}
   .badge{display:inline-block;background:#CCFBF0;color:var(--teal);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
   h1{font-size:28px;margin:14px 0 8px;letter-spacing:-.02em}
   p.lead{margin:0 0 28px;color:var(--muted);font-size:15px}
-  .card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px;text-decoration:none;color:inherit;box-shadow:0 4px 14px rgba(15,23,42,.04);transition:transform .12s ease}
+  .tools{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:14px}
+  .card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;color:inherit;box-shadow:0 4px 14px rgba(15,23,42,.04);transition:transform .12s ease}
   .card:hover{transform:translateY(-2px)}
-  .card .tag{font-size:12px;font-weight:700;color:var(--teal)}
-  .card h2{font-size:18px;margin:6px 0 6px}
+  .card .tag{font-size:12px;font-weight:700;color:var(--teal);line-height:1.4}
+  .card h2{font-size:18px;margin:6px 0 6px;letter-spacing:-.02em}
   .card p{margin:0;color:var(--muted);font-size:14px}
+  .card .go{margin-top:auto;padding-top:12px;font-size:13px;font-weight:800;color:var(--teal)}
   .card.store{background:var(--ink);color:#fff;border-color:var(--ink)}
   .card.store .tag{color:#5EEAD4}
   .card.store p{color:#CBD5E1}
+  .card.store .go{color:#5EEAD4}
   footer{margin-top:32px;font-size:12px;color:var(--muted);text-align:center}
+  @media (min-width:520px){
+    .tools{grid-template-columns:1fr 1fr}
+  }
 </style>
 </head>
 <body>
@@ -31,11 +42,21 @@
   <h1>실무 무료 진단기 모음</h1>
   <p class="lead">로그인·서버 전송 없이 내 브라우저에서 30초 만에 확인하세요.</p>
 
-  <a class="card" href="./vat-checker/">
-    <div class="tag">2026년 2기 부가세 · 2027.1.25(월) 마감</div>
-    <h2>🧮 플랫폼 부가세 누락 진단기</h2>
-    <p>크몽·리틀리·스마트스토어·숨고·자사몰 PG 실입금액 그대로 신고하면 얼마나 빠지는지 바로 계산해 드려요.</p>
-  </a>
+  <div class="tools">
+    <a class="card" href="./vat-checker/">
+      <div class="tag">2026년 2기 부가세 · 2027.1.25(월) 마감</div>
+      <h2>🧮 플랫폼 부가세 누락 진단기</h2>
+      <p>크몽·리틀리·스마트스토어·숨고·자사몰 PG 실입금액 그대로 신고하면 얼마나 빠지는지 바로 계산해 드려요.</p>
+      <div class="go">30초 진단하기 →</div>
+    </a>
+
+    <a class="card" href="./academy-checker/">
+      <div class="tag">2026년 귀속 사업장현황신고 · 2027.2.10(수) 마감 · 설 연휴 2/6~9 직후</div>
+      <h2>🏫 학원·교습소·공부방 현황신고 누락 체크</h2>
+      <p>수강 연인원×단가 수입금액검토표, 카드·현금영수증·계좌이체 합산, 3중 대조를 8문항 30초로 점검해요.</p>
+      <div class="go">30초 진단하기 →</div>
+    </a>
+  </div>
 
   <a class="card store" href="https://litt.ly/easykit" target="_blank" rel="noopener">
     <div class="tag">EASYKIT STORE</div>

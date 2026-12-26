@@ -151,6 +151,13 @@ button,input{font-family:inherit}
 .btn-cta:active{transform:translateY(1px)}
 .cta-sub{text-align:center;font-size:11.5px;color:#94A3B8;margin-top:9px;line-height:1.5}
 .cta-all{display:block;text-align:center;font-size:12.5px;color:#CCFBF0;text-decoration:underline;text-underline-offset:3px;margin-top:12px}
+.cross-link{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid #BFE3DD;border-radius:16px;padding:13px 14px;margin-top:14px;text-decoration:none;color:inherit;box-shadow:var(--shadow)}
+.cross-link .cl-emoji{font-size:22px;flex:none;line-height:1}
+.cross-link .cl-text{min-width:0;flex:1}
+.cross-link small{display:block;font-size:11px;font-weight:800;color:var(--teal-700);letter-spacing:.02em}
+.cross-link b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.4;margin-top:1px}
+.cross-link em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);line-height:1.5;margin-top:2px}
+.cross-link .cl-arrow{font-size:18px;font-weight:800;color:var(--teal);flex:none}
 .disclaimer{font-size:12px;line-height:1.62;color:var(--muted);background:#EBEFF2;border-radius:12px;padding:12px 14px;margin:16px 0 0}
 .foot{font-size:11.5px;color:#8A99AA;line-height:1.65;margin-top:14px}
 .foot p{margin:0 0 4px}
@@ -331,6 +338,17 @@ button,input{font-family:inherit}
     <div class="cta-sub">1인사업자 견적·미수금·부가세 올인원 키트 · 리틀리 9,900원부터</div>
     <a class="cta-all" href="https://litt.ly/easykit" target="_blank" rel="noopener">EasyKit 전체 상품 보기 → litt.ly/easykit</a>
   </section>
+
+  <!-- 다른 무료 진단기 -->
+  <a class="cross-link" href="../academy-checker/">
+    <span class="cl-emoji" aria-hidden="true">🏫</span>
+    <span class="cl-text">
+      <small>다른 무료 진단기</small>
+      <b>학원·교습소·공부방 사업장현황신고 누락 위험 진단기</b>
+      <em>수강 연인원×단가 검토표·3중 대조 30초 체크 · 2027.2.10(수) 마감</em>
+    </span>
+    <span class="cl-arrow" aria-hidden="true">→</span>
+  </a>
 
   <p class="disclaimer">참고용 간편 진단 도구입니다. 세무 자문이나 신고 대행이 아니며, 정확한 신고 금액은 홈택스·세무사를 통해 확인해 주세요.</p>
 
